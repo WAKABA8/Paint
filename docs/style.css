@@ -19,6 +19,6 @@
     background-color: transparent;
 }
 
-#view {
+#canvas {
     pointer-events: all;
 }
